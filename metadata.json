@@ -1,0 +1,6 @@
+{
+  "name": "EvsaFarm",
+  "description": "Aplikasi pencatatan harian produksi ayam petelur dengan 4 kandang bernomor (19 ekor) dan penyimpanan database SQL lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">EvsaFarm</string>
+    <string name="splash_logo_desc">Logo EvsaFarm Ayam Petelur</string>
+    <string name="splash_loading_text">Memuat data peternakan…</string>
+</resources>
